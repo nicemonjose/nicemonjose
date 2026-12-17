@@ -72,7 +72,7 @@ export function EntitySphere({ labels }: { labels: string[] }) {
     const css = getComputedStyle(document.documentElement);
     const ember = css.getPropertyValue("--ember").trim() || "#FF8A3D";
     const signal = css.getPropertyValue("--signal").trim() || "#3DDC97";
-    const font = `500 ${small ? 10 : 12}px ${css.getPropertyValue("--f-mono") || "monospace"}`;
+    const font = `500 ${small ? 10 : 12}px ${css.getPropertyValue("--f-poppins") || "sans-serif"}`;
 
     const project = (n: Node3) => {
       // rotate Y then X
