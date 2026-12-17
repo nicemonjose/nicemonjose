@@ -3,7 +3,7 @@
    Ink + bone, two semantic accents:
      --signal (green)  = ranked on Google
      --ember  (amber)  = cited by AI
-   Type: Bricolage Grotesque (display) · Geist (text) · Geist Mono (labels)
+   Type: Poppins everywhere (headings, text and labels)
    ===================================================================== */
 
 :root {
@@ -25,9 +25,9 @@
   --max: 1360px;
   --header-h: 76px;
 
-  --font-display: var(--f-display), "Times New Roman", serif;
-  --font-sans: var(--f-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: var(--f-mono), ui-monospace, "Cascadia Code", Consolas, monospace;
+  --font-display: var(--f-poppins), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: var(--f-poppins), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--f-poppins), system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* ---------- reset ---------- */
