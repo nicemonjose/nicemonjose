@@ -4,7 +4,7 @@
 export const site = {
   url: "https://nicemonjose.com",
   name: "Nicemon Jose",
-  title: "Nicemon Jose: SEO Expert in Kottayam, Kerala | AEO & GEO Specialist",
+  title: "Nicemon Jose: SEO Expert in Kerala | AEO & GEO Specialist",
   description:
     "Nicemon Jose is an SEO, AEO and GEO expert in Kottayam, Kerala. 7+ years, 60+ projects in India and the GCC. Rank on Google and get cited in AI answers.",
   ogTitle: "Nicemon Jose: SEO, AEO and GEO Expert in Kerala",
@@ -36,6 +36,7 @@ export const contact = {
 
 // Primary navigation. `section` = the home-page section that lights the item up while scrolling.
 export const nav = [
+  { href: "/", label: "Home", section: "top" },
   { href: "/about/", label: "About", section: "about" },
   { href: "/services/", label: "Services", section: "expertise" },
   { href: "/#work", label: "Work", section: "work" },
