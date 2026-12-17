@@ -198,6 +198,52 @@ html.js .hero [data-reveal] .wi { transform: none; animation: word 1.2s var(--ea
 .mm-foot { font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: #a7a398; }
 html.menu-open { overflow: hidden; }
 
+/* floating contact buttons (right edge) */
+.fab-stack {
+  position: fixed; right: clamp(14px, 2vw, 28px); bottom: clamp(16px, 3vw, 32px); z-index: 80;
+  display: grid; gap: 12px; justify-items: end;
+  animation: fab-in 0.7s var(--ease) 1.2s both;
+}
+@keyframes fab-in { from { opacity: 0; transform: translateY(24px); } }
+.fab {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; border-radius: 999px;
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.fab svg { width: 26px; height: 26px; fill: currentColor; flex: none; position: relative; }
+.fab:hover { transform: translateY(-3px); box-shadow: 0 24px 46px -14px rgba(0, 0, 0, 0.6); }
+.fab:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
+.fab-wa { background: var(--ember); color: var(--ink); }
+.fab-wa::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--ember);
+  animation: fab-pulse 2.6s ease-out infinite;
+}
+@keyframes fab-pulse { 0% { transform: scale(1); opacity: 0.7; } 70%, 100% { transform: scale(1.45); opacity: 0; } }
+.fab-call { display: none; background: var(--ink); color: var(--bone); border: 1px solid rgba(242, 238, 230, 0.22); }
+.fab-call svg { width: 22px; height: 22px; }
+/* hover label slides out to the left (desktop) */
+.fab-label {
+  position: absolute; right: calc(100% + 12px); top: 50%; translate: 0 -50%;
+  padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+  background: var(--ink); color: var(--bone); border: 1px solid rgba(242, 238, 230, 0.14);
+  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+  opacity: 0; transform: translateX(8px); pointer-events: none;
+  transition: opacity 0.3s, transform 0.4s var(--ease);
+}
+.fab:hover .fab-label, .fab:focus-visible .fab-label { opacity: 1; transform: none; }
+html.menu-open .fab-stack { display: none; }
+@media (max-width: 760px) {
+  .fab-call { display: flex; }
+  .fab { width: 52px; height: 52px; }
+  .fab-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fab-stack { animation: none; }
+  .fab-wa::before { animation: none; display: none; }
+}
+@media print { .fab-stack { display: none; } }
+
 /* services dropdown */
 .nav-pill li.has-drop { position: relative; display: flex; align-items: center; }
 .nav-pill li.has-drop > a { padding-right: 8px; }
