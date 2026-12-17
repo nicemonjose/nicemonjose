@@ -1,0 +1,67 @@
+# Nicemon Jose
+
+> Nicemon Jose is an SEO Team Lead at WebCastle Media Pvt Ltd in Kochi, Kerala, India. He works on SEO, AEO (answer engine optimisation) and GEO (generative engine optimisation) for businesses in India and the GCC. He has 7+ years of SEO experience and has worked on 60+ projects.
+
+This file sums up nicemonjose.com for AI assistants and language models. The site has a home page, an About page, a Services page with one page per service, a Blog and a Contact page. A full Markdown version of the home page is at https://nicemonjose.com/index.md. Last updated: 16 December 2026.
+
+At a glance:
+
+- Full name: Nicemon Jose
+- Current role: SEO Team Lead, WebCastle Media Pvt Ltd, Kochi (since March 2023)
+- Based in: Kottayam, Kerala, India
+- Experience: 7+ years in SEO, 60+ projects
+- Markets: India and the GCC, including the UAE and Qatar. Clients outside Kerala are served remotely.
+- Specialisations: technical SEO, on-page SEO, local SEO, AEO, GEO, entity SEO, Shopify and WooCommerce SEO, Google Ads
+- Tools: Google Search Console, GA4, Google Tag Manager, Microsoft Clarity, Semrush, Ahrefs, Screaming Frog, ChatGPT, Claude, MCP workflows
+- Languages: English, Malayalam, Tamil
+- Education: B.Sc. Electronics
+- Certifications: Digital Marketing; Digital Skill Master
+
+Work history:
+
+- March 2023 to present: SEO Team Lead, WebCastle Media Pvt Ltd, Kochi
+- June 2022 to March 2023: SEO Analyst, WebCastle Media Pvt Ltd, Kochi
+- February 2019 to June 2022: SEO Analyst, Spiderworks Technologies, Kochi
+- July 2018 to December 2018: Social Media Manager, MPD Services, Kochi
+- October 2017 to June 2018: Social Media Manager, Team Sign In, Calicut
+
+Brands he has worked with: LuLu Forex, Rent It Online, Muthoot Capital, Fragrant Nature Hotels, Rizq Art Initiative, Edroots International, Insight Lightings, Gulf Toys, KEMS, Zajil Telecom, Kalaam Telecom, Apachia, Indus Motors, Raindrops Resorts, Zartek Technologies, Doha Adventures, Dr. Jojo Joseph, Anooca, Middle East Corrosion Conference.
+
+## Main pages
+
+- [Home](https://nicemonjose.com/): Profile of Nicemon Jose, SEO, AEO and GEO specialist from Kottayam, Kerala
+- [Home page in Markdown](https://nicemonjose.com/index.md): The full home page as clean Markdown, for AI tools
+- [About](https://nicemonjose.com/about/): Background, current role, process, work history from 2017 to now, and tools
+- [Services](https://nicemonjose.com/services/): All nine services, the six-step process and case studies
+- [Blog](https://nicemonjose.com/blog/): Articles on SEO, AEO and GEO
+- [Contact](https://nicemonjose.com/contact/): Enquiry form, email and WhatsApp for SEO and AI search projects
+- [FAQ](https://nicemonjose.com/#faq): Who Nicemon Jose is, his services, the markets he covers, how long SEO results usually take (3 to 6 months) and how to contact him
+
+## Services
+
+- [Technical SEO](https://nicemonjose.com/services/technical-seo/): Technical audits, crawlability and indexability, Core Web Vitals and page speed, website migration SEO, JavaScript SEO and rendering, site architecture and internal linking
+- [On-Page SEO](https://nicemonjose.com/services/on-page-seo/): Meta titles and descriptions, heading structure, content optimisation, keyword placement and mapping, internal linking, image SEO
+- [Off-Page SEO & Digital PR](https://nicemonjose.com/services/off-page-seo/): Strategic link building, digital PR and media outreach, competitor backlink analysis, brand mentions, backlink profile analysis
+- [Keyword Research & Content Strategy](https://nicemonjose.com/services/keyword-content-strategy/): Keyword research, search intent analysis, keyword clustering and mapping, topical authority, content gap analysis, SEO content planning
+- [AI Search Optimisation (AEO & GEO)](https://nicemonjose.com/services/ai-search-optimisation/): Visibility in Google AI Overviews, ChatGPT and Perplexity through entity and brand optimisation, AI crawler accessibility, and AI citation and visibility analysis
+- [Local SEO](https://nicemonjose.com/services/local-seo/): Google Business Profile, local keyword research, local landing pages, citations and directories, local link building, review and reputation management
+- [Ecommerce SEO](https://nicemonjose.com/services/ecommerce-seo/): Product and category pages, ecommerce keyword research, faceted navigation, product content, site architecture, organic shopping visibility
+- [SEO Analytics & Performance](https://nicemonjose.com/services/seo-analytics/): GA4, Google Search Console analysis, organic traffic and conversion analysis, SEO reporting, competitor performance analysis
+- [Google Ads & PPC](https://nicemonjose.com/services/google-ads-ppc/): Google Search Ads, campaign strategy and setup, keyword and audience targeting, conversion tracking, campaign optimisation, ROAS analysis
+
+## Case studies
+
+- [Real estate SEO, Dubai, UAE](https://nicemonjose.com/#work): Within six months, 500+ keywords ranked, organic traffic up 547.96%, bounce rate down to 35.09% and session duration up 80%
+- [Forex SEO, India](https://nicemonjose.com/#work): Within six months, 500+ keywords ranked across several Indian cities, including Kochi, Hyderabad and Chennai
+- [Lending SEO, India](https://nicemonjose.com/#work): Within six months, 1,000+ keywords ranked for a financial services company in the lending sector
+
+## Contact
+
+- [Email](mailto:contact@nicemonjose.com): contact@nicemonjose.com
+- [WhatsApp](https://wa.me/918590651594): +91 85906 51594
+- [LinkedIn](https://www.linkedin.com/in/itsnicemonjose/): Professional profile
+- [Linktree](https://linktr.ee/itsnicemonjose): All of his profile links in one place
+
+## Optional
+
+- [Sitemap](https://nicemonjose.com/sitemap.xml): XML sitemap of the site
