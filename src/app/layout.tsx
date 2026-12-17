@@ -4,6 +4,7 @@ import { site } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/sections/Footer";
 import { Interactions } from "@/components/Interactions";
+import { FloatingContact } from "@/components/FloatingContact";
 import "./globals.css";
 
 const display = Bricolage_Grotesque({ subsets: ["latin"], axes: ["opsz"], variable: "--f-display", display: "swap" });
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <FloatingContact />
         <Interactions />
         <div className="grain" aria-hidden="true" />
       </body>
