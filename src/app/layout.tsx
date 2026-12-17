@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
+import { Poppins } from "next/font/google";
 import { site } from "@/data/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -7,9 +7,8 @@ import { Interactions } from "@/components/Interactions";
 import { FloatingContact } from "@/components/FloatingContact";
 import "./globals.css";
 
-const display = Bricolage_Grotesque({ subsets: ["latin"], axes: ["opsz"], variable: "--f-display", display: "swap" });
-const sans = Geist({ subsets: ["latin"], variable: "--f-sans", display: "swap" });
-const mono = Geist_Mono({ subsets: ["latin"], variable: "--f-mono", display: "swap" });
+// One family site-wide. Weights: 300 light, 400 body, 500 medium, 600 headings, 700 bold.
+const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], variable: "--f-poppins", display: "swap" });
 
 // Site-wide defaults. Every page sets its own title, description and canonical (see src/lib/seo.tsx).
 export const metadata: Metadata = {
@@ -33,7 +32,7 @@ const gtm = `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date(
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${display.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en-IN" className={poppins.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
         <script dangerouslySetInnerHTML={{ __html: gtm }} />
