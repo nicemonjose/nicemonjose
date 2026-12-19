@@ -28,6 +28,7 @@ export async function generateMetadata({ params }: Props) {
     type: "article",
     publishedTime: p.date,
     modifiedTime: p.updated ?? p.date,
+    image: p.cover ? { url: `${p.cover}-1200.jpg`, alt: p.coverAlt ?? p.title } : undefined,
   });
 }
 
@@ -51,7 +52,7 @@ export default async function PostPage({ params }: Props) {
             dateModified: p.updated ?? p.date,
             author: personRef,
             publisher: personRef,
-            image: `${site.url}/images/nicemon-jose-og.jpg`,
+            image: `${site.url}${p.cover ? `${p.cover}-1200.jpg` : "/images/nicemon-jose-og.jpg"}`,
             mainEntityOfPage: `${site.url}${path}`,
             isPartOf: { "@id": `${site.url}/blog/#blog` },
             articleSection: p.category,
@@ -75,6 +76,16 @@ export default async function PostPage({ params }: Props) {
       />
 
       <article className="post theme-light section-sheet">
+        {p.cover && (
+          <div className="container">
+            <figure className="post-cover">
+              <picture>
+                <source type="image/webp" srcSet={`${p.cover}-720.webp 720w, ${p.cover}-1200.webp 1200w`} sizes="(max-width: 1260px) 92vw, 1160px" />
+                <img src={`${p.cover}-1200.jpg`} alt={p.coverAlt ?? p.title} width={1200} height={630} fetchPriority="high" decoding="async" />
+              </picture>
+            </figure>
+          </div>
+        )}
         <div className="container post-wrap">
           <div className="prose" dangerouslySetInnerHTML={{ __html: p.html }} />
           <aside className="post-aside">
