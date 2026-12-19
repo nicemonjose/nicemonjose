@@ -21,6 +21,13 @@ export type Post = {
   category: string;
   /** Optional service slug, so the post shows on that service page. */
   service?: string;
+  /**
+   * Optional cover image. Give the base path without size or extension, e.g.
+   *   cover: /images/blog/my-post
+   * and put my-post-1200.jpg, my-post-1200.webp and my-post-720.webp in public/images/blog.
+   */
+  cover?: string;
+  coverAlt?: string;
   readMinutes: number;
   html: string;
 };
@@ -57,6 +64,8 @@ export function getPosts(): Post[] {
         updated: data.updated || undefined,
         category: data.category || "SEO",
         service: data.service || undefined,
+        cover: data.cover || undefined,
+        coverAlt: data.cover_alt || undefined,
         readMinutes: Math.max(1, Math.round(words / 220)),
         html: marked.parse(body, { async: false }) as string,
       } satisfies Post;
