@@ -5,6 +5,8 @@ description: Practical ways to get your business mentioned in ChatGPT, Google AI
 date: 2026-12-16
 category: AI Search
 service: ai-search-optimisation
+cover: /images/blog/how-to-get-your-business-featured-in-ai-search
+cover_alt: Cover for How to Get Your Business Featured in AI Search: an AI answer citing a business website as its source
 ---
 Imagine someone asking ChatGPT, "Which is the best digital marketing agency in Kochi?" or "Can you recommend a reliable resort in Kerala?"
 
