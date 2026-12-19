@@ -5,6 +5,8 @@ description: Doing SEO but still not ranking? 10 problems to investigate, from k
 date: 2026-12-20
 category: SEO Strategy
 service: keyword-content-strategy
+cover: /images/blog/why-your-website-isnt-ranking-on-google
+cover_alt: Cover for Why Your Website Isn't Ranking on Google: an SEO diagnosis checklist of 10 problems to investigate
 ---
 You have hired an SEO professional, invested in content creation, optimised your website and spent months working towards better Google rankings. But when you check your target keywords, your competitors are still appearing ahead of you.
 
