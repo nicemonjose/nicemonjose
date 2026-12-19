@@ -11,7 +11,10 @@ export function pageMeta({
   type = "website",
   publishedTime,
   modifiedTime,
+  image,
 }: {
+  /** Optional page-specific share image (1200x630), e.g. a blog cover. */
+  image?: { url: string; alt: string };
   title: string;
   description: string;
   /** Path with trailing slash, e.g. "/about/" */
@@ -21,6 +24,7 @@ export function pageMeta({
   modifiedTime?: string;
 }): Metadata {
   const full = `${title} | ${site.name}`;
+  const og = image ? { ...ogImage, ...image } : ogImage;
   return {
     title: { absolute: full },
     description,
@@ -32,10 +36,10 @@ export function pageMeta({
       locale: "en_IN",
       title: full,
       description,
-      images: [ogImage],
+      images: [og],
       ...(type === "article" ? { publishedTime, modifiedTime, authors: [site.url + "/about/"] } : {}),
     },
-    twitter: { card: "summary_large_image", site: "@itsnicemonjose", title: full, description, images: [ogImage.url] },
+    twitter: { card: "summary_large_image", site: "@itsnicemonjose", title: full, description, images: [og.url] },
   };
 }
 
