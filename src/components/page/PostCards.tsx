@@ -6,7 +6,15 @@ export function PostCards({ posts }: { posts: Post[] }) {
     <ul className="post-grid">
       {posts.map((p, i) => (
         <li key={p.slug} data-reveal style={{ "--delay": `${(i % 3) * 80}ms` } as React.CSSProperties}>
-          <a href={`/blog/${p.slug}/`} className="post-card" data-spotlight data-cursor="Read">
+          <a href={`/blog/${p.slug}/`} className={`post-card${p.cover ? " has-cover" : ""}`} data-spotlight data-cursor="Read">
+            {p.cover && (
+              <span className="post-card-cover">
+                <picture>
+                  <source type="image/webp" srcSet={`${p.cover}-720.webp`} />
+                  <img src={`${p.cover}-1200.jpg`} alt="" width={720} height={378} loading="lazy" decoding="async" />
+                </picture>
+              </span>
+            )}
             <span className="post-meta">
               <span className="svc-tag">{p.category}</span>
               <time dateTime={p.date}>{formatDate(p.date)}</time>
