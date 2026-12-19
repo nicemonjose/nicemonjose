@@ -36,7 +36,8 @@ export function PageHero({
           </ol>
         </nav>
         {eyebrow && <p className="eyebrow" data-reveal>{eyebrow}</p>}
-        <h1 id="page-title" className="page-title" data-reveal>
+        {/* Long titles (e.g. blog posts) get a smaller, wider headline so they don't run to 6+ lines */}
+        <h1 id="page-title" className={`page-title${title.replace(/\*/g, "").length > 60 ? " is-long" : ""}`} data-reveal>
           <SplitWords text={title} />
         </h1>
         {lede && <p className="page-lede" data-reveal>{lede}</p>}
