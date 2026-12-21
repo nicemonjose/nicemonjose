@@ -294,10 +294,10 @@ export const experience = [
 ];
 
 export const clients = [
-  "LuLu Forex", "Rent It Online", "Muthoot Capital", "Fragrant Nature Hotels", "Rizq Art Initiative",
+  "LuLu Forex", "Rent It Online", "Dentique Dental Clinic", "Tubewash", "Rizq Art Initiative",
   "Edroots International", "Insight Lightings", "Gulf Toys", "KEMS", "Zajil Telecom", "Kalaam Telecom",
   "Apachia", "Indus Motors", "Raindrops Resorts", "Zartek Technologies", "Doha Adventures",
-  "Dr. Jojo Joseph", "Anooca", "Middle East Corrosion Conference",
+  "Dr. Jojo Joseph", "Anooca", "MECC", "KCC Homes", "Giridhar Eye Institute", "Logic School of Management",
 ];
 
 export const industries = ["Hospitality", "Banking & finance", "Real estate", "E-commerce", "Automotive", "Telecom"];
