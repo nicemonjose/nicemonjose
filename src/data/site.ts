@@ -4,15 +4,15 @@
 export const site = {
   url: "https://nicemonjose.com",
   name: "Nicemon Jose",
-  title: "Nicemon Jose: SEO Expert in Kerala | AEO & GEO Specialist",
+  title: "Nicemon Jose: SEO Expert in Kottayam, Kerala | AEO & GEO",
   description:
-    "Nicemon Jose is an SEO, AEO and GEO expert in Kottayam, Kerala. 7+ years, 60+ projects in India and the GCC. Rank on Google and get cited in AI answers.",
-  ogTitle: "Nicemon Jose: SEO, AEO and GEO Expert in Kerala",
+    "Nicemon Jose is an SEO expert in Kottayam, Kerala, also working in AEO and GEO. 7+ years, 60+ projects. Rank on Google and get cited in AI answers.",
+  ogTitle: "Nicemon Jose: SEO Expert in Kottayam, Kerala",
   ogDescription:
     "7+ years in SEO and 60+ projects across India, the UAE and Qatar. Technical SEO, AI search optimisation (AEO and GEO), local SEO and Google Ads.",
   gtmId: "GTM-5RKH2R3D",
   formspree: "https://formspree.io/f/mbdnwdoo",
-  updated: "2026-12-16",
+  updated: "2026-12-26",
 };
 
 export const contact = {
@@ -65,7 +65,7 @@ export const heroServices = [
 
 export const about = {
   paragraphs: [
-    "Nicemon Jose is an SEO expert and digital marketing strategist based in Kottayam, Kerala, with over 7 years in search engine optimisation. He is the SEO Team Lead at WebCastle Media Pvt Ltd, Kochi, where he leads SEO strategy for businesses across India and the GCC.",
+    "Nicemon Jose is an SEO expert in Kottayam, Kerala, and a digital marketing strategist with over 7 years in search engine optimisation. He is the SEO Team Lead at WebCastle Media Pvt Ltd, Kochi, where he leads SEO strategy for businesses across India and the GCC.",
     "Across 60+ projects in hospitality, finance, real estate, e-commerce and automotive, his work spans technical SEO, keyword research, content strategy, local SEO, Google Ads and organic growth.",
     "His specialism is AI search optimisation (AEO and GEO): helping businesses show up in Google AI Overviews, ChatGPT and other AI-powered search through entity optimisation, structured data, semantic SEO and authoritative content.",
   ],
@@ -353,11 +353,12 @@ export const insights = [
 ];
 
 export const faqs = [
-  { q: "Who is Nicemon Jose?", a: "Nicemon Jose is an SEO, AEO and GEO specialist from Kottayam, Kerala, and the SEO Team Lead at WebCastle Media Pvt Ltd in Kochi. He has 7+ years of SEO experience and has delivered 60+ projects for brands in India, the UAE and Qatar." },
+  { q: "Who is Nicemon Jose?", a: "Nicemon Jose is an SEO expert in Kottayam, Kerala, and the SEO Team Lead at WebCastle Media Pvt Ltd in Kochi. He specialises in SEO, AEO and GEO, has 7+ years of experience and has delivered 60+ projects for brands in India, the UAE and Qatar." },
   { q: "What is the difference between SEO, AEO and GEO?", a: "SEO helps a page rank in search results. AEO structures content so it's chosen as the direct answer in featured snippets and Google AI Overviews. GEO helps a brand get named and cited in answers from AI tools such as ChatGPT, Gemini and Perplexity." },
   { q: "Is Nicemon Jose an AEO and GEO expert?", a: "Yes. Nicemon Jose builds AEO and GEO frameworks at WebCastle Media for clients in India and the GCC. His work covers entity optimisation, structured data, FAQ schema, llms.txt and content written so AI Overviews and ChatGPT can quote it." },
   { q: "What SEO services does Nicemon Jose offer?", a: "Technical SEO, on-page SEO, off-page SEO and digital PR, keyword research and content strategy, AI search optimisation (AEO and GEO), local SEO, ecommerce SEO, SEO analytics and performance reporting, and Google Ads and PPC." },
   { q: "How do I choose an SEO expert in Kerala?", a: "Ask for case studies with numbers and timeframes, check that the work starts with a technical audit before any new content, and ask how results are reported. Also ask how they track visibility in Google AI Overviews and ChatGPT, since Google now shows AI answers above the results for many searches." },
+  { q: "Is there an SEO expert in Kottayam who works with small local businesses?", a: "Yes. Nicemon Jose is based in Kottayam and works on local SEO, including Google Business Profile optimisation, local keyword research and local landing pages. The Starter package is designed for small businesses and local service providers." },
   { q: "Does Nicemon Jose work with businesses outside Kerala?", a: "Yes. Nicemon Jose works with clients across India, the UAE and Qatar, and delivers projects remotely." },
   { q: "How long does SEO take to show results?", a: "Most projects show clear results in 3 to 6 months. The timeline depends on how competitive the keywords are and where the site starts. The three case studies on this site each reached 500+ keyword rankings within six months." },
   { q: "Can you guarantee my website will be cited by ChatGPT or Google AI Overviews?", a: "No one can guarantee AI citations, because each platform picks its own sources. Nicemon Jose removes the blockers and raises the odds: AI crawler access, answer-first content, structured data, consistent entity details across the web, and tracking of how often the brand appears in AI answers." },
