@@ -9,7 +9,9 @@ import { Expertise } from "@/components/sections/Expertise";
 import { Work } from "@/components/sections/Work";
 import { Journey } from "@/components/sections/Journey";
 import { Toolkit } from "@/components/sections/Toolkit";
-import { Insights } from "@/components/sections/Insights";
+import { PackagesPreview } from "@/components/sections/PackagesPreview";
+import { LatestPosts } from "@/components/sections/LatestPosts";
+import { HomeFaq } from "@/components/sections/HomeFaq";
 import { Contact } from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
@@ -49,7 +51,9 @@ export default function Home() {
       <Work />
       <Journey />
       <Toolkit />
-      <Insights />
+      <PackagesPreview />
+      <LatestPosts />
+      <HomeFaq />
       <Contact />
     </>
   );

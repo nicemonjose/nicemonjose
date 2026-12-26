@@ -99,7 +99,7 @@ function CopyEmail() {
   );
 }
 
-export function Contact({ eyebrow = "07 — Contact" }: { eyebrow?: string }) {
+export function Contact({ eyebrow = "08 — Contact" }: { eyebrow?: string }) {
   return (
     <section id="contact" className="contact theme-dark section-sheet" aria-labelledby="contact-title">
       <div className="contact-aura" aria-hidden="true" />

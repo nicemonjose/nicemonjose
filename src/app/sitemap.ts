@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 // Built automatically from the pages, services and blog posts. No manual edits needed.
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = site.updated;
-  const pages = ["/", "/about/", "/services/", "/contact/", "/blog/"];
+  const pages = ["/", "/about/", "/services/", "/packages/", "/contact/", "/blog/"];
   return [
     ...pages.map((p) => ({ url: `${site.url}${p}`, lastModified: updated })),
     ...services.map((s) => ({ url: `${site.url}/services/${s.slug}/`, lastModified: updated })),

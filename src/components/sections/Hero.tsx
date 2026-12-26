@@ -17,7 +17,7 @@ export function Hero() {
             <span className="hero-name">Nicemon Jose</span>
             <span className="sr-only">: </span>
             <span className="hero-display">
-              <SplitWords text="SEO Expert in *Kottayam, Kerala.*" start={2} />
+              <SplitWords text="SEO, AEO & GEO *Expert in Kerala.*" start={2} />
             </span>
           </h1>
 
@@ -26,8 +26,8 @@ export function Hero() {
           </p>
 
           <p className="hero-intro">
-            I&rsquo;m Nicemon Jose, an SEO, AEO and GEO specialist based in Kottayam, Kerala,  working as SEO Team Lead at WebCastle Media, Kochi. For
-            7+ years I&rsquo;ve helped businesses to rank in Google Search and get cited in
+            I&rsquo;m Nicemon Jose, an SEO, AEO and GEO specialist and SEO Team Lead at WebCastle Media, Kochi. For
+            7+ years I&rsquo;ve helped businesses in India, the UAE and Qatar rank in Google Search and get cited in
             Google AI Overviews, ChatGPT and Perplexity, across 60+ projects.
           </p>
 

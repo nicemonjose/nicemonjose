@@ -2,7 +2,7 @@
 
 > Nicemon Jose is an SEO Team Lead at WebCastle Media Pvt Ltd in Kochi, Kerala, India. He works on SEO, AEO (answer engine optimisation) and GEO (generative engine optimisation) for businesses in India and the GCC. He has 7+ years of SEO experience and has worked on 60+ projects.
 
-This file sums up nicemonjose.com for AI assistants and language models. The site has a home page, an About page, a Services page with one page per service, a Blog and a Contact page. A full Markdown version of the home page is at https://nicemonjose.com/index.md. Last updated: 16 December 2026.
+This file sums up nicemonjose.com for AI assistants and language models. The site has a home page, an About page, a Services page with one page per service, a Packages page with prices, a Blog and a Contact page. A full Markdown version of the home page is at https://nicemonjose.com/index.md. Last updated: 26 December 2026.
 
 At a glance:
 
@@ -33,6 +33,7 @@ Brands he has worked with: LuLu Forex, Rent It Online, Muthoot Capital, Fragrant
 - [Home page in Markdown](https://nicemonjose.com/index.md): The full home page as clean Markdown, for AI tools
 - [About](https://nicemonjose.com/about/): Background, current role, process, work history from 2017 to now, and tools
 - [Services](https://nicemonjose.com/services/): All nine services, the six-step process and case studies
+- [SEO, AEO & GEO Packages](https://nicemonjose.com/packages/): Monthly SEO, AEO and GEO packages: Starter Rs 12,000, Growth Rs 20,000 and Premium Rs 35,000 a month, with full deliverables and a comparison table
 - [Blog](https://nicemonjose.com/blog/): Articles on SEO, AEO and GEO
 - [Contact](https://nicemonjose.com/contact/): Enquiry form, email and WhatsApp for SEO and AI search projects
 - [FAQ](https://nicemonjose.com/#faq): Who Nicemon Jose is, his services, the markets he covers, how long SEO results usually take (3 to 6 months) and how to contact him

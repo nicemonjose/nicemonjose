@@ -216,19 +216,23 @@ LuLu Forex, Rent It Online, Muthoot Capital, Fragrant Nature Hotels, Rizq Art In
 - **AI stack:** ChatGPT, Claude, MCP workflows
 - **Platforms:** Shopify, WooCommerce, Google Ads, Google Business Profile
 
-## Insights
+## SEO, AEO & GEO packages
 
-### SEO, AEO and GEO are three layers of the same job
-SEO gets a page ranked. AEO gets it chosen as the direct answer. GEO gets the brand named inside AI-generated responses. All three rest on the same base: a crawlable site, clear content and a business or person that search engines can identify. Skip the base and none of the layers hold.
+Monthly packages. Full deliverables and the comparison table: [nicemonjose.com/packages/](https://nicemonjose.com/packages/)
 
-### How long SEO really takes
-Most projects show clear results in 3 to 6 months. The timeline depends on how competitive the keywords are and where the site starts. The three case studies above each reached 500+ keyword rankings within six months.
+| | Starter | Growth (most popular) | Premium |
+|---|---|---|---|
+| Price a month | ₹12,000 | ₹20,000 | ₹35,000 |
+| Targeted keywords | 15 | 30 | 70 to 150 |
+| Page optimisation | Important pages | Up to 25 a month | Unlimited existing eligible pages, subject to agreed priorities and capacity |
+| Blog posts a month | 2 | 4 | 6 |
+| AEO and GEO | Essential | Advanced | Comprehensive |
 
-### No one can guarantee an AI citation
-Each AI platform picks its own sources, so guarantees are a red flag. What can be done is removing the blockers and raising the odds: AI crawler access, answer-first content, structured data, consistent entity details across the web, and tracking how often the brand appears in AI answers.
+## Latest from the blog
 
-### How to choose an SEO expert
-Ask for case studies with numbers and timeframes. Check that work starts with a technical audit before any new content, and ask how results are reported. Ask how they track visibility in Google AI Overviews and ChatGPT, since Google now shows AI answers above the results for many searches.
+- [Why Your Website Isn't Ranking on Google, Even After Doing SEO: 10 Problems You Should Investigate](https://nicemonjose.com/blog/why-your-website-isnt-ranking-on-google/): Doing SEO but still not ranking? 10 problems to investigate, from keyword choice and search intent to indexing, cannibalisation and measurement.
+- [Google Now Requires Sign-In to View Page 4: What This Means for SEO](https://nicemonjose.com/blog/google-sign-in-page-4-seo-impact/): Google now asks signed-out desktop users to sign in after 30 search results. Discover how this affects rank tracking, SEO reports and keyword monitoring.
+- [How Website Redesigns Impact SEO Rankings Even Without URL Changes](https://nicemonjose.com/blog/how-website-redesigns-impact-seo-rankings/): A redesign can hurt SEO rankings even when URLs stay the same. The 8 common causes, from lost content to trailing slashes, and how to prevent them.
 
 ## Frequently asked questions
 

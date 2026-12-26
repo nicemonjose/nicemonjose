@@ -95,6 +95,9 @@ export default function ServicesPage() {
               </li>
             ))}
           </ol>
+          <p className="pkg-link" data-reveal>
+            Looking for monthly SEO with fixed deliverables? <a href="/packages/" className="link-arrow">See SEO packages and prices <span aria-hidden="true">&rarr;</span></a>
+          </p>
         </div>
       </section>
 

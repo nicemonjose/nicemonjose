@@ -4,7 +4,7 @@
 export const site = {
   url: "https://nicemonjose.com",
   name: "Nicemon Jose",
-  title: "Nicemon Jose: SEO Expert in Kottayam, Kerala | AEO & GEO Specialist",
+  title: "Nicemon Jose: SEO Expert in Kerala | AEO & GEO Specialist",
   description:
     "Nicemon Jose is an SEO, AEO and GEO expert in Kottayam, Kerala. 7+ years, 60+ projects in India and the GCC. Rank on Google and get cited in AI answers.",
   ogTitle: "Nicemon Jose: SEO, AEO and GEO Expert in Kerala",
@@ -40,7 +40,8 @@ export const nav = [
   { href: "/about/", label: "About", section: "about" },
   { href: "/services/", label: "Services", section: "expertise" },
   { href: "/#work", label: "Work", section: "work" },
-  { href: "/blog/", label: "Blog", section: "insights" },
+  { href: "/packages/", label: "Packages", section: "packages" },
+  { href: "/blog/", label: "Blog", section: "blog" },
   { href: "/contact/", label: "Contact", section: "contact" },
 ];
 
@@ -294,10 +295,10 @@ export const experience = [
 ];
 
 export const clients = [
-  "LuLu Forex", "Rent It Online", "Dentique Dental Clinic", "Tubewash", "Rizq Art Initiative",
+  "LuLu Forex", "Rent It Online", "Muthoot Capital", "Fragrant Nature Hotels", "Rizq Art Initiative",
   "Edroots International", "Insight Lightings", "Gulf Toys", "KEMS", "Zajil Telecom", "Kalaam Telecom",
   "Apachia", "Indus Motors", "Raindrops Resorts", "Zartek Technologies", "Doha Adventures",
-  "Dr. Jojo Joseph", "Anooca", "MECC", "KCC Homes", "Giridhar Eye Institute", "Logic School of Management",
+  "Dr. Jojo Joseph", "Anooca", "Middle East Corrosion Conference",
 ];
 
 export const industries = ["Hospitality", "Banking & finance", "Real estate", "E-commerce", "Automotive", "Telecom"];
@@ -323,7 +324,7 @@ export const credentials = [
   { kind: "Markets", title: "India · UAE · Qatar · GCC", note: "Delivered remotely" },
 ];
 
-// Short-form thinking, drawn from the FAQ on the previous site.
+// Short notes shown on the blog page only while there are no posts.
 export const insights = [
   {
     tag: "AI search",
@@ -356,9 +357,8 @@ export const faqs = [
   { q: "What is the difference between SEO, AEO and GEO?", a: "SEO helps a page rank in search results. AEO structures content so it's chosen as the direct answer in featured snippets and Google AI Overviews. GEO helps a brand get named and cited in answers from AI tools such as ChatGPT, Gemini and Perplexity." },
   { q: "Is Nicemon Jose an AEO and GEO expert?", a: "Yes. Nicemon Jose builds AEO and GEO frameworks at WebCastle Media for clients in India and the GCC. His work covers entity optimisation, structured data, FAQ schema, llms.txt and content written so AI Overviews and ChatGPT can quote it." },
   { q: "What SEO services does Nicemon Jose offer?", a: "Technical SEO, on-page SEO, off-page SEO and digital PR, keyword research and content strategy, AI search optimisation (AEO and GEO), local SEO, ecommerce SEO, SEO analytics and performance reporting, and Google Ads and PPC." },
-  { q: "How do I choose an SEO expert in Kottayam, Kerala?", a: "Ask for case studies with numbers and timeframes, check that the work starts with a technical audit before any new content, and ask how results are reported. Also ask how they track visibility in Google AI Overviews and ChatGPT, since Google now shows AI answers above the results for many searches." },
+  { q: "How do I choose an SEO expert in Kerala?", a: "Ask for case studies with numbers and timeframes, check that the work starts with a technical audit before any new content, and ask how results are reported. Also ask how they track visibility in Google AI Overviews and ChatGPT, since Google now shows AI answers above the results for many searches." },
   { q: "Does Nicemon Jose work with businesses outside Kerala?", a: "Yes. Nicemon Jose works with clients across India, the UAE and Qatar, and delivers projects remotely." },
-  { q: "How much do Nicemon Jose's SEO services cost?", a: "Our pricing depends on keyword competition and the effort required to rank on Google's first page. Monthly SEO packages start at ₹12,000. However, for better results and faster progress, we recommend our ₹20,000–₹25,000 per month package, which offers the best value for most businesses." },
   { q: "How long does SEO take to show results?", a: "Most projects show clear results in 3 to 6 months. The timeline depends on how competitive the keywords are and where the site starts. The three case studies on this site each reached 500+ keyword rankings within six months." },
   { q: "Can you guarantee my website will be cited by ChatGPT or Google AI Overviews?", a: "No one can guarantee AI citations, because each platform picks its own sources. Nicemon Jose removes the blockers and raises the odds: AI crawler access, answer-first content, structured data, consistent entity details across the web, and tracking of how often the brand appears in AI answers." },
   { q: "Which industries has Nicemon Jose worked in?", a: "Hospitality, banking and financial services, real estate, e-commerce, automotive and telecom, with brands such as LuLu Forex, Muthoot Capital, Fragrant Nature Hotels and Zajil Telecom." },
