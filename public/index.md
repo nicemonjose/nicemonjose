@@ -1,13 +1,13 @@
 ---
-title: "Nicemon Jose: SEO, AEO & GEO Expert in Kerala"
-description: "Nicemon Jose is an SEO, AEO and GEO expert in Kottayam, Kerala. 7+ years, 60+ projects in India and the GCC. Rank on Google and get cited in AI answers."
+title: "Nicemon Jose: SEO Expert in Kottayam, Kerala"
+description: "Nicemon Jose is an SEO expert in Kottayam, Kerala, also working in AEO and GEO. 7+ years, 60+ projects. Rank on Google and get cited in AI answers."
 url: https://nicemonjose.com/
 author: Nicemon Jose
 lang: en-IN
-updated: 2026-12-11
+updated: 2026-12-26
 ---
 
-# Nicemon Jose: SEO, AEO & GEO Expert in Kerala
+# Nicemon Jose: SEO Expert in Kottayam, Kerala
 
 > Found on Search. Featured in AI.
 
@@ -34,7 +34,7 @@ This is the Markdown version of [nicemonjose.com](https://nicemonjose.com/), wri
 
 ## About
 
-Nicemon Jose is an SEO expert and digital marketing strategist based in Kottayam, Kerala, with over 7 years in search engine optimisation. He is the SEO Team Lead at WebCastle Media Pvt Ltd, Kochi, where he leads SEO strategy for businesses across India and the GCC.
+Nicemon Jose is an SEO expert in Kottayam, Kerala, and a digital marketing strategist with over 7 years in search engine optimisation. He is the SEO Team Lead at WebCastle Media Pvt Ltd, Kochi, where he leads SEO strategy for businesses across India and the GCC.
 
 Across 60+ projects in hospitality, finance, real estate, e-commerce and automotive, his work spans technical SEO, keyword research, content strategy, local SEO, Google Ads and organic growth.
 
@@ -237,7 +237,7 @@ Monthly packages. Full deliverables and the comparison table: [nicemonjose.com/p
 ## Frequently asked questions
 
 ### Who is Nicemon Jose?
-Nicemon Jose is an SEO, AEO and GEO specialist from Kottayam, Kerala, and the SEO Team Lead at WebCastle Media Pvt Ltd in Kochi. He has 7+ years of SEO experience and has delivered 60+ projects for brands in India, the UAE and Qatar.
+Nicemon Jose is an SEO expert in Kottayam, Kerala, and the SEO Team Lead at WebCastle Media Pvt Ltd in Kochi. He specialises in SEO, AEO and GEO, has 7+ years of experience and has delivered 60+ projects for brands in India, the UAE and Qatar.
 
 ### What is the difference between SEO, AEO and GEO?
 SEO helps a page rank in search results. AEO structures content so it's chosen as the direct answer in featured snippets and Google AI Overviews. GEO helps a brand get named and cited in answers from AI tools such as ChatGPT, Gemini and Perplexity.
@@ -250,6 +250,9 @@ Technical SEO, on-page SEO, off-page SEO and digital PR, keyword research and co
 
 ### How do I choose an SEO expert in Kerala?
 Ask for case studies with numbers and timeframes, check that the work starts with a technical audit before any new content, and ask how results are reported. Also ask how they track visibility in Google AI Overviews and ChatGPT, since Google now shows AI answers above the results for many searches.
+
+### Is there an SEO expert in Kottayam who works with small local businesses?
+Yes. Nicemon Jose is based in Kottayam and works on local SEO, including Google Business Profile optimisation, local keyword research and local landing pages. The Starter package is designed for small businesses and local service providers.
 
 ### Does Nicemon Jose work with businesses outside Kerala?
 Yes. Nicemon Jose works with clients across India, the UAE and Qatar, and delivers projects remotely.
