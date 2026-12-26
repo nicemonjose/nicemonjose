@@ -110,7 +110,7 @@ export function Contact({ eyebrow = "08 — Contact" }: { eyebrow?: string }) {
             <SplitWords text="Let’s make your brand *the answer.*" />
           </h2>
           <p className="section-sub">
-            Send your website and what you need help with. I reply the same day, by email or WhatsApp. It&rsquo;s{" "}
+            Looking for an SEO expert in Kottayam? Send your website and what you need help with. I reply the same day, by email or WhatsApp. It&rsquo;s{" "}
             <strong><KeralaClock /></strong> in Kerala right now.
           </p>
         </div>
