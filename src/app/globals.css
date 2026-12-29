@@ -584,6 +584,32 @@ html.js .about-portrait[data-reveal][data-in] .about-portrait-img { clip-path: i
 .query svg { color: var(--tone); }
 .query:hover { background: rgba(242, 238, 230, 0.12); transform: translateY(-2px); }
 
+/* Search Console proof */
+.proof { display: grid; gap: 8px; width: 100%; padding: 0; text-align: left; cursor: zoom-in; }
+.proof img { width: 100%; height: auto; border-radius: 12px; background: #fff; border: 1px solid rgba(242, 238, 230, 0.16); transition: transform 0.6s var(--ease), border-color 0.4s; }
+.proof:hover img { transform: scale(1.015); border-color: var(--tone); }
+.proof-cap { font-size: 0.78rem; color: #a7a398; }
+.proof-cap b { font-weight: 500; color: var(--bone); }
+.proof-dialog { width: min(1240px, calc(100vw - 32px)); }
+.proof-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.2rem, 2vw, 1.7rem); line-height: 1.2; letter-spacing: -0.03em; }
+.proof-full { overflow-x: auto; border-radius: 14px; background: #fff; }
+.proof-full img { width: 100%; height: auto; max-width: none; }
+@media (max-width: 760px) { .proof-full img { width: 760px; } }
+/* Short laptop screens: the graph takes the entity map's place so the card still fits. */
+.work-pin.is-pinned .case { grid-template-rows: minmax(0, 1fr); }
+.work-pin.is-pinned .case-visual { min-height: 0; }
+.work-pin.is-pinned .case-visual > :not(.entity-map) { flex: none; }
+@media (min-width: 1024px) and (max-height: 800px) {
+  .work-pin.is-pinned .has-proof .entity-map { display: none; }
+  .work-pin.is-pinned .case { height: 84vh; padding: 26px 30px; }
+  .work-pin.is-pinned .case-meta { margin-bottom: 14px; }
+  .work-pin.is-pinned .case-metric { margin: 14px 0 10px; }
+  .work-pin.is-pinned .case-metric b { font-size: 3.2rem; }
+  .work-pin.is-pinned .case-summary { font-size: 0.9rem; line-height: 1.5; }
+  .work-pin.is-pinned .case-outcomes { margin-top: 12px; gap: 4px 14px; }
+  .work-pin.is-pinned .case-foot { padding-top: 12px; }
+}
+
 /* entity map */
 .entity-map { width: 100%; max-height: 100%; overflow: visible; --tone: var(--ember); }
 .entity-map.tone-green { --tone: var(--signal); }
