@@ -8,6 +8,8 @@ import { SplitWords } from "@/components/SplitWords";
 
 function CaseCard({ cs }: { cs: CaseStudy }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const proofDialog = useRef<HTMLDialogElement>(null);
+  const proof = cs.proof;
   return (
     <article className={`case tone-${cs.tone}`} id={cs.id} aria-labelledby={`${cs.id}-title`}>
       <div className="case-info">
@@ -39,7 +41,7 @@ function CaseCard({ cs }: { cs: CaseStudy }) {
         </div>
       </div>
 
-      <div className="case-visual" data-cursor="Entities">
+      <div className={`case-visual${proof ? " has-proof" : ""}`} data-cursor="Entities">
         <EntityMap center={cs.hub} entities={cs.entities} tone={cs.tone} />
         <div className="case-queries" aria-label="Example queries ranked">
           {cs.queries.map((q) => (
@@ -49,7 +51,28 @@ function CaseCard({ cs }: { cs: CaseStudy }) {
             </span>
           ))}
         </div>
+        {proof && (
+          <button type="button" className="proof" onClick={() => proofDialog.current?.showModal()} aria-label={`Enlarge the Search Console graph: ${proof.stats}, ${proof.period}`} data-cursor="Zoom">
+            <img src={`${proof.image}-720.webp`} srcSet={`${proof.image}-720.webp 720w, ${proof.image}.webp ${proof.width}w`} sizes="(max-width: 1023px) 86vw, 540px" width={proof.width} height={proof.height} alt={proof.alt} loading="lazy" decoding="async" />
+            <span className="proof-cap"><b>Google Search Console</b> · {proof.period}</span>
+          </button>
+        )}
       </div>
+
+      {proof && (
+        <dialog ref={proofDialog} className="case-dialog proof-dialog" aria-labelledby={`${cs.id}-proof`} onClick={(e) => { if (e.target === proofDialog.current) proofDialog.current?.close(); }}>
+          <div className="dialog-inner">
+            <header>
+              <p className="eyebrow">Google Search Console · {proof.period}</p>
+              <h4 id={`${cs.id}-proof`} className="proof-title">{proof.stats}</h4>
+              <button type="button" className="dialog-close" onClick={() => proofDialog.current?.close()} aria-label="Close">×</button>
+            </header>
+            <div className="proof-full" tabIndex={0} role="region" aria-label="Search Console graph">
+              <img src={`${proof.image}.webp`} width={proof.width} height={proof.height} alt={proof.alt} loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </dialog>
+      )}
 
       <dialog ref={dialog} className="case-dialog" aria-labelledby={`${cs.id}-dlg`} onClick={(e) => { if (e.target === dialog.current) dialog.current?.close(); }}>
         <div className="dialog-inner">
