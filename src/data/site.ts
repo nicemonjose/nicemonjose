@@ -200,6 +200,8 @@ export type CaseStudy = {
   approach: { title: string; text: string }[];
   hub: string;
   tone: "green" | "amber" | "violet";
+  /** Optional Search Console screenshot: public/images/work/NAME.webp plus a 720px wide NAME-720.webp. */
+  proof?: { image: string; width: number; height: number; stats: string; period: string; alt: string };
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -226,6 +228,11 @@ export const caseStudies: CaseStudy[] = [
     ],
     hub: "Dubai rentals",
     tone: "amber",
+    proof: {
+      image: "/images/work/gsc-uae-real-estate", width: 1219, height: 408,
+      stats: "10.4K clicks and 468K impressions", period: "October 2022 to July 2023",
+      alt: "Google Search Console graph for the UAE real estate rental site, October 2022 to July 2023: 10.4K clicks and 468K impressions, both rising",
+    },
   },
   {
     id: "case-india-forex",
@@ -250,6 +257,11 @@ export const caseStudies: CaseStudy[] = [
     ],
     hub: "Forex",
     tone: "green",
+    proof: {
+      image: "/images/work/gsc-india-forex", width: 1398, height: 492,
+      stats: "35K clicks and 5.41M impressions", period: "January to October 2026",
+      alt: "Google Search Console graph for the Indian forex company, January to October 2026: 35K clicks and 5.41M impressions, both rising",
+    },
   },
   {
     id: "case-india-lending",
