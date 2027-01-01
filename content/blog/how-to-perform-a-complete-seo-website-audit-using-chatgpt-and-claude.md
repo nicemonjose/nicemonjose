@@ -429,7 +429,7 @@ Give the assistant the page, its search queries and its conversion data. Ask for
 
 Once you're comfortable with that process, expand the audit to the rest of the website.
 
-<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the skill (ZIP)</span></a><a class="btn btn-line" href="/downloads/SKILL.md" download><span>Download SKILL.md only</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report.html" target="_blank" rel="noopener"><span>View sample HTML report</span></a></div>
+<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the skill (ZIP)</span></a><a class="btn btn-line" href="/downloads/SKILL.md" download><span>Download SKILL.md only</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report" target="_blank" rel="noopener"><span>View sample HTML report</span></a></div>
 
 I welcome feedback from anyone using the skill. If you need help checking a recommendation or building an organic growth strategy for your business, you can [get in touch with me](/contact/).
 
