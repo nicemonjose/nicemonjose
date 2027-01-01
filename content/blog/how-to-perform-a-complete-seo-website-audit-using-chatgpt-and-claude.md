@@ -24,7 +24,7 @@ I created the Advanced SEO Website Audit & Growth Strategist to make those quest
 
 I'm sharing the skill for free so that freelancers, agencies, marketers and business owners can use the same process. It also includes a template for a standalone HTML report that you can review in a browser and share with clients.
 
-<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the free AI SEO audit skill</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report.html" target="_blank" rel="noopener"><span>Preview the HTML report</span></a></div>
+<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the free AI SEO audit skill</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report" target="_blank" rel="noopener"><span>Preview the HTML report</span></a></div>
 
 ## What is an AI SEO audit?
 
