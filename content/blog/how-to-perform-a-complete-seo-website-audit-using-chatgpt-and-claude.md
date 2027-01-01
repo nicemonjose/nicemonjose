@@ -148,7 +148,7 @@ You can use the same core instructions in ChatGPT and Claude. The installation s
 | Format | Markdown instructions and a packaged skill folder |
 | Output | Interactive HTML report and 90-day action plan |
 
-<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the skill (ZIP)</span></a><a class="btn btn-line" href="/downloads/SKILL.md" download><span>Download SKILL.md only</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report.html" target="_blank" rel="noopener"><span>Preview report</span></a></div>
+<div class="post-actions"><a class="btn btn-ember" href="/downloads/seo-website-audit.zip" download><span>Download the skill (ZIP)</span></a><a class="btn btn-line" href="/downloads/SKILL.md" download><span>Download SKILL.md only</span></a><a class="btn btn-line" href="/downloads/seo-audit-sample-report" target="_blank" rel="noopener"><span>Preview report</span></a></div>
 
 ## How to install the skill in ChatGPT
 
@@ -232,7 +232,7 @@ The report opens with an executive summary and a severity dashboard. The next se
 
 Open the file in a browser, filter by priority and check each critical finding against the source. Before sharing it with a client, check that the report contains no private links or sensitive data. Use the print option to save a PDF for a meeting.
 
-<div class="post-actions"><a class="btn btn-line" href="/downloads/seo-audit-sample-report.html" target="_blank" rel="noopener"><span>View the interactive SEO audit report example</span></a></div>
+<div class="post-actions"><a class="btn btn-line" href="/downloads/seo-audit-sample-report" target="_blank" rel="noopener"><span>View the interactive SEO audit report example</span></a></div>
 
 ## A practical example from my portfolio
 
