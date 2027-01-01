@@ -415,7 +415,7 @@ I still use dedicated tools for large crawls, backlink research and historical m
 
 ### How often should I audit my website?
 
-I recommend a full audit every three to six months, with regular monitoring in between. Review the site again after a migration, [redesign](/blog/how-website-redesigns-impact-seo-rankings/) or major traffic drop.
+I recommend a full audit every month. Review the site again after a migration, [redesign](/blog/how-website-redesigns-impact-seo-rankings/) or major traffic drop.
 
 ### Do I need coding experience?
 
