@@ -230,9 +230,9 @@ Monthly packages. Full deliverables and the comparison table: [nicemonjose.com/p
 
 ## Latest from the blog
 
+- [How to Perform a Complete SEO Website Audit Using ChatGPT and Claude](https://nicemonjose.com/blog/how-to-perform-a-complete-seo-website-audit-using-chatgpt-and-claude/): Learn how to perform a complete SEO audit using ChatGPT and Claude. Download my free AI SEO audit skill and generate detailed HTML audit reports.
 - [Why Your Website Isn't Ranking on Google, Even After Doing SEO: 10 Problems You Should Investigate](https://nicemonjose.com/blog/why-your-website-isnt-ranking-on-google/): Doing SEO but still not ranking? 10 problems to investigate, from keyword choice and search intent to indexing, cannibalisation and measurement.
 - [Google Now Requires Sign-In to View Page 4: What This Means for SEO](https://nicemonjose.com/blog/google-sign-in-page-4-seo-impact/): Google now asks signed-out desktop users to sign in after 30 search results. Discover how this affects rank tracking, SEO reports and keyword monitoring.
-- [How Website Redesigns Impact SEO Rankings Even Without URL Changes](https://nicemonjose.com/blog/how-website-redesigns-impact-seo-rankings/): A redesign can hurt SEO rankings even when URLs stay the same. The 8 common causes, from lost content to trailing slashes, and how to prevent them.
 
 ## Frequently asked questions
 
